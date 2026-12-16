@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "modforcliend",
+  "version": "1.5.1",
+  "name": "modforcliend by atalass", "authors": ["atalass"],
+  "environment": "client",
+  "entrypoints": { "client": ["kitsort.KitSort"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.17.0", "fabric-api": "*" }
+}
